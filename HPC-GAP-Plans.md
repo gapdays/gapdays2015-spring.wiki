@@ -44,6 +44,10 @@ For now this is mostly a list of questions, but hopefully they can guide us towa
 
 * polycyclic group collectors causes problems (TODO: document ways to reproduce that, describe issue; Steve and Max H. know more about it; Max H. might work on it)
 
+* Typing of plists that you only have read access to is two problems:
+** In some situations to get the type or do tests such as IsMatrix you need to recurse down through all nested subobjects -- for instance to find out if the list is loopy (contains itself). To do this safely (or efficiently in the presence of heavily shared sublists) the regular code uses TNUM changes to record where it has already been. This is not possible if some or all of the list is read-only.
+** Because we cannot change the TNUM of the list, some information may not be remembered between successive typings of the same list. GAP code tends to assume that they will be.
+
 * ... TODO ....
 
 
