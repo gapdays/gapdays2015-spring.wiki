@@ -16,6 +16,11 @@ For now this is mostly a list of questions, but hopefully they can guide us towa
 * kernel documentation (for people who want to port resp. fix C / C++ code
   in both the GAP kernel as well as in kernel extensions provided by packages)
 
+* Tests:
+  * For the correct operation of the HPC specific features
+  * For the continued correct operation of the library features that we had to modify to make them thread-safe
+
+
 ## ... make HPC-GAP in single-threaded mode a viable replacement for plain GAP?
 
 * in particular, what is slower / faster?
