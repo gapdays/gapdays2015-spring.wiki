@@ -103,6 +103,6 @@ TODO: give some examples
 
 * but we also need a good transition plan to be able to migrate most (ideally, all) existing packages and user code; we do not want the GAP 3->4 transition disaster to be repeated
 
-  * Usual GAP4 code breaks HPCGAP (e.g., new Error, MakeImmutable: Argument has inaccessible subobjects) What to do?
+  * Usual GAP4 code breaks HPCGAP (e.g., new [Error, MakeImmutable: Argument has inaccessible subobjects](https://github.com/gap-system/gap/issues/58)) What to do?
      * Make HPCGAP backwards compatible (optimal)
      * Make an HPCGAP compatible GAP4 version (e.g., by backporting some of the HPC features) (suboptimal)
