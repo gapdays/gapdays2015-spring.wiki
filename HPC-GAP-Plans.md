@@ -72,6 +72,22 @@ documentation.
 TODO: the hpcgap documentation currently lives in a separate world; conver it
 to GAPDoc format?
 
+## ... to figure out whether my code works in HPC-GAP?
+
+Suppose a user already have some existing code (or a package), and wants to know whether it "works" in HPC-GAP. What should they look out for? How should they test? And after that, how to address problems one finds along the way?
+
+Of course passing test suites is a good first test, but in the end it only
+tells you whether things work in a single thread. Which is of course a start. But: What are good strategies to figure out whether things keep working across multiple threads?
+
+Some specific hints and/or examples would be helpful. Here's a potential start:
+
+* You could run your test suite in multiple threads, i.e. start it in multiple threads.
+
+* Once that works, try to create objects in one thread and use them in others.
+TODO: give some examples
+
+* ...
+
 
 ## ... to make HPC-GAP ready to be the successor of GAP, i.e. turn it into GAP 5.0?
 
