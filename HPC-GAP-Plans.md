@@ -22,6 +22,14 @@ For now this is mostly a list of questions, but hopefully they can guide us towa
 * provide concrete examples / benchmarks, that showcase specific slowdowns
 * any known functionality regressions?
 
+<!-- -->
+
+* Single-threaded mode should (essentially) be performance-neutral and have identical functionality compared to normal GAP, assuming:
+    * The Gasman garbage collector is used for single-threaded mode (there are already #ifdef's, but it doesn't compile yet).
+    * Ward isn't being used (since it's unnecessary).
+    * Relevant concurrency primitives become no-ops.
+* Individual GAP libraries may be adversely affected by being made thread-safe.
+
 ## ... make HPC-GAP usable for a general audience in multi-threaded mode?
 
 * provide a list of concrete issues that need to be addressed eventually, perhaps with priorities, and ideally also some hints (e.g.: for things that need to be fixed in many places, provide 1-2 examples comparing old code and fixed code)
