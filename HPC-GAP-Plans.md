@@ -1,4 +1,4 @@
-# HPC-GAP future: questsions and planning
+# HPC-GAP future: questions and planning
 
 For now this is mostly a list of questions, but hopefully they can guide us towards some actual plans.
 
@@ -88,7 +88,7 @@ Things that need to be done include:
 TODO: describe where these need to be done. E.g. where to find the kernel
 documentation.
 
-TODO: the hpcgap documentation currently lives in a separate world; conver it
+TODO: the hpcgap documentation currently lives in a separate world; convert it
 to GAPDoc format?
 
 ## ... to figure out whether my code works in HPC-GAP?
