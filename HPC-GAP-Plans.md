@@ -1,5 +1,6 @@
-# HPC-GAP planning
+# HPC-GAP future: questsions and planning
 
+For now this is mostly a list of questions, but hopefully they can guide us towards some actual plans.
 
 ## What needs to be done to...
 
