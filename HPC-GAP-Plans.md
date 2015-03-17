@@ -1,0 +1,79 @@
+# HPC-GAP planning
+
+
+## What needs to be done to...
+
+## ... to make a public HPC-GAP beta release?
+
+* stable single-threaded mode (see below)
+
+* documentation for end users: not just starting HPC-GAP, but also
+  some basic hints on experimenting with parallelization, and pitfalls
+
+* documentation for package developers on how to port packages
+
+* kernel documentation (for people who want to port resp. fix C / C++ code
+  in both the GAP kernel as well as in kernel extensions provided by packages)
+
+## ... make HPC-GAP in single-threaded mode a viable replacement for plain GAP?
+
+* in particular, what is slower / faster?
+* provide concrete examples / benchmarks, that showcase specific slowdowns
+* any known functionality regressions?
+
+## ... make HPC-GAP usable for a general audience in multi-threaded mode?
+
+* provide a list of concrete issues that need to be addressed eventually, perhaps with priorities, and ideally also some hints (e.g.: for things that need to be fixed in many places, provide 1-2 examples comparing old code and fixed code)
+
+* below are a few preliminary lists, please feel free to add to them. We may want to put this into an issue tracker somewhere, though 
+
+### issues: incorrect / unexpected results, crashes
+
+* readline / color prompt issues :)
+
+* conversions can be problematic, i.e. places that uses thing like `ConvertToMatrixRep` or `ConvertToVectorRep` (TODO: give some concrete examples for this)
+
+* polycyclic group collectors causes problems (TODO: document ways to reproduce that, describe issue; Steve and Max H. know more about it; Max H. might work on it)
+
+* ... TODO ....
+
+
+### issues: performance regressions
+
+* provide concrete examples!
+
+* for each example, analyze what causes the slowdown; e.g. changed memory management; ward guards; other locking features; etc.
+
+* then, we can (a) try to fix it, or at least improve the situation; and (b) document typical such regressions, and where possible workarounds, so that users / package authors may know about them, so they can (1) decide if it matters to them, (2) deal with it if necessary, possible
+
+* ...
+
+
+## ... to get better documentation?
+
+Well, obviously, somebody needs to write it... :). But if people want to help with that, then as with everything else, they need to know what needs to be done, and where.
+
+Things that need to be done include:
+
+* documentation for end users: not just starting HPC-GAP, but also
+  some basic hints on experimenting with parallelization, and pitfalls
+
+* documentation for package developers on how to port packages
+
+* kernel documentation (for people who want to port resp. fix C / C++ code
+  in both the GAP kernel as well as in kernel extensions provided by packages)
+
+* on the long run, some tutorial might also be helpful, showcasing things one can do with parallelization, but also pitfalls
+
+TODO: describe where these need to be done. E.g. where to find the kernel
+documentation.
+
+TODO: the hpcgap documentation currently lives in a separate world; conver it
+to GAPDoc format?
+
+
+## ... to make HPC-GAP ready to be the successor of GAP, i.e. turn it into GAP 5.0?
+
+* of corse all of the above
+
+* but we also need a good transition plan to be able to migrate most (ideally, all) existing packages and user code; we do not want the GAP 3->4 transition disaster to be repeated
