@@ -61,6 +61,8 @@ For now this is mostly a list of questions, but hopefully they can guide us towa
 
 * ...
 
+### issues: usability
+* Probably make the multi-=threaded UI a bit nicer and more importantly document how it works so that it can be extended by anyone who wants to.
 
 ## ... to get better documentation?
 
